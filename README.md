@@ -1,4 +1,4 @@
-<img width="1027" height="843" alt="image" src="https://github.com/user-attachments/assets/383d747a-f473-41fa-8456-d51631b85862" /><h1>Overview: Lab 8 Windows 10 Remote Access: Remote Desktop, Remote Registry</h1>
+<h1>Overview: Lab 8 Windows 10 Remote Access: Remote Desktop, Remote Registry</h1>
 
 This section of the home lab documentation we will set up and use **Remote Desktop** and **Remote Registry** for remote access to a **Windows 11** machine in a VirtualBox environment. 
 
